@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Notas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Controle Acadêmico</h1>
+
+    <div class="container">
+        <input type="text" id="nome" placeholder="Nome do Aluno">
+        <input type="number" id="nota1" placeholder="Nota 1">
+        <input type="number" id="nota2" placeholder="Nota 2">
+        <input type="number" id="nota3" placeholder="Nota 3">
+        <br>
+        <button id="btnCriar">Cadastrar Aluno</button>
+        <button id="btnLimparLista">Limpar Lista</button>
+    </div>
+
+    <hr style="margin: 20px 0; border: 0; border-top: 1px solid #ccc;">
+
+    <div class="edit-box">
+        <p><small>Clique em um aluno na lista abaixo para editar</small></p>
+        <input type="text" id="IDEditar" placeholder="Novo nome">
+        <button id="btnEditar">Salvar Nome</button>
+    </div>
+
+    <div id="resultado"></div>
+
+    <canvas id="grafico" width="500" height="300"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
