@@ -11,17 +11,19 @@ function cadastrarAluno() {
     let n1 = document.getElementById("nota1").value;
     let n2 = document.getElementById("nota2").value;
     let n3 = document.getElementById("nota3").value;
+     let n4 = document.getElementById("nota4").value;
 
-    if (nome === "" || n1 === "" || n2 === "" || n3 === "") {
-        alert("Por favor, preencha o nome e as três notas!");
+    if (nome === "" || n1 === "" || n2 === "" || n3 === ""|| n4 === "") {
+        alert("Por favor, preencha o nome e as quatro notas!");
         return;
     }
 
     let nota1 = parseFloat(n1);
     let nota2 = parseFloat(n2);
     let nota3 = parseFloat(n3);
+    let nota4 = parseFloat(n4);
 
-    let media = (nota1 + nota2 + nota3) / 3;
+    let media = (nota1 + nota2 + nota3 + nota4) / 4;
     let situacao = (media >= 7) ? "Aprovado" : (media >= 5 ? "Recuperação" : "Reprovado");
 
     let aluno = {
@@ -111,6 +113,7 @@ function limpar() {
     document.getElementById("nota1").value = "";
     document.getElementById("nota2").value = "";
     document.getElementById("nota3").value = "";
+      document.getElementById("nota4").value = "";
 }
 
 function limparTodaLista() {
